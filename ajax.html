@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio AJAX</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <main class="container">
+    <h1>Ejercicio AJAX</h1>
+
+    <section class="card">
+      <label for="url">URL:</label>
+      <input type="text" id="url">
+
+      <button onclick="cargarContenido()">Cargar contenido</button>
+
+      <h3>Estado:</h3>
+      <pre id="estado"></pre>
+
+      <h3>Código:</h3>
+      <pre id="codigo"></pre>
+
+      <h3>Cabeceras:</h3>
+      <pre id="cabeceras"></pre>
+
+      <h3>Contenido:</h3>
+      <pre id="contenido"></pre>
+    </section>
+
+    <br>
+    <a class="volver" href="index.html">Volver al inicio</a>
+  </main>
+
+  <script src="scripts.js"></script>
+</body>
+</html>
